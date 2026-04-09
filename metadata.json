@@ -1,0 +1,5 @@
+{
+  "name": "G-TECH: 3D Music Visualizer",
+  "description": "A high-end 3D music visualizer featuring a reactive DNA spiral that pulses to your music. Drag and drop any MP3 to begin.",
+  "requestFramePermissions": []
+}
